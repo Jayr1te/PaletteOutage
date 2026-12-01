@@ -135,6 +135,14 @@ PrefabInstance:
       propertyPath: targetScene
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 8014467630319406398, guid: 77fe8b2272876d64eb0b7fa403e94d0b, type: 3}
+      propertyPath: playerTargetX
+      value: -24
+      objectReference: {fileID: 0}
+    - target: {fileID: 8014467630319406398, guid: 77fe8b2272876d64eb0b7fa403e94d0b, type: 3}
+      propertyPath: playerTargetY
+      value: 24
+      objectReference: {fileID: 0}
     - target: {fileID: 8678787240622991464, guid: 77fe8b2272876d64eb0b7fa403e94d0b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.7177384

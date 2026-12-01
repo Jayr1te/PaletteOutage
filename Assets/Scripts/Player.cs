@@ -38,6 +38,12 @@ public class Player : MonoBehaviour
         moveAction = InputSystem.actions.FindAction("Move");
         jumpAction = InputSystem.actions.FindAction("Jump");
         attackAction = InputSystem.actions.FindAction("Attack");
+
+        if (RoomManager.Instance.playerSpawnSet)
+        {
+            transform.position = new Vector3(RoomManager.Instance.playerSpawnX,RoomManager.Instance.playerSpawnY,0);
+        }
+
     }
 
     // Update is called once per frame

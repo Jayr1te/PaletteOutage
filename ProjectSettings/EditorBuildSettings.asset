@@ -23,5 +23,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/AttackUpgradeRoom.unity
     guid: eda1338f385f3f240ab0562d19acffbb
+  - enabled: 1
+    path: Assets/Scenes/forest1.unity
+    guid: af51a554db5b0fb4f95ad41a1f037226
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
