@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 public class RoomTransition : MonoBehaviour
 {
 
-    public int targetScene = 0;
+    public string targetScene = "Start";
     public float playerTargetX = 0;
     public float playerTargetY = 0;
 

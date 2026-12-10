@@ -26,6 +26,8 @@ public class Player : MonoBehaviour
     private InputAction jumpAction;
     private InputAction attackAction;
 
+    public GameObject CameraObject;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -325,6 +327,12 @@ public class Player : MonoBehaviour
         transform.localScale = new Vector3(direction,1.0f,1.0f); // If moving left, then the player is flipped horizontally
         animator.SetFloat("xVel",rb.linearVelocityX);
         animator.SetFloat("yVel",rb.linearVelocityY);
+
+        CameraObject.transform.position = new Vector3(transform.position.x,transform.position.y,-10);
+        float cameraX = Mathf.Clamp(CameraObject.transform.position.x,CameraManager.Instance.cameraHorzBounds.x,CameraManager.Instance.cameraHorzBounds.y);
+        float cameraY = Mathf.Clamp(CameraObject.transform.position.y,CameraManager.Instance.cameraVertBounds.x,CameraManager.Instance.cameraVertBounds.y);
+        CameraObject.transform.position = new Vector3(cameraX,cameraY,-10);
+        print("a");
 
     }
 

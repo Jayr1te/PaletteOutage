@@ -463,6 +463,7 @@ MonoBehaviour:
   audioSource: {fileID: 0}
   swingSound: {fileID: 0}
   jumpSound: {fileID: 0}
+  CameraObject: {fileID: 7613583432236674963}
 --- !u!95 &185873723992998425
 Animator:
   serializedVersion: 7
