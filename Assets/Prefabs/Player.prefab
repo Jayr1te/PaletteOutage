@@ -206,8 +206,8 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 34
-  orthographic: 1
+  field of view: 55
+  orthographic: 0
   orthographic size: 5
   m_Depth: -1
   m_CullingMask:
@@ -460,7 +460,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc279770eb341d84f9bd0a9d939c8751, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
-  gravity: 10
+  audioSource: {fileID: 0}
+  swingSound: {fileID: 0}
+  jumpSound: {fileID: 0}
 --- !u!95 &185873723992998425
 Animator:
   serializedVersion: 7
