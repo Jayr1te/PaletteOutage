@@ -38,5 +38,14 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/forest5.unity
     guid: 41bb4f5d029d3694db7049518476195b
+  - enabled: 1
+    path: Assets/Scenes/WalljumpRoom.unity
+    guid: 2dd33285ec54c104f82e5a641d0d4063
+  - enabled: 1
+    path: Assets/Scenes/forest6.unity
+    guid: 525fabd87618cc7499626c69552f7eb3
+  - enabled: 1
+    path: Assets/Scenes/forest7.unity
+    guid: 44dcf993bbda68042b6ac9e021505788
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

@@ -135,6 +135,14 @@ PrefabInstance:
       propertyPath: targetScene
       value: forest6
       objectReference: {fileID: 0}
+    - target: {fileID: 8014467630319406398, guid: 77fe8b2272876d64eb0b7fa403e94d0b, type: 3}
+      propertyPath: playerTargetX
+      value: -0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8014467630319406398, guid: 77fe8b2272876d64eb0b7fa403e94d0b, type: 3}
+      propertyPath: playerTargetY
+      value: -1
+      objectReference: {fileID: 0}
     - target: {fileID: 8678787240622991464, guid: 77fe8b2272876d64eb0b7fa403e94d0b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 45.095
@@ -462,11 +470,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 8283826610143341270, guid: 56ee5f32cb9c73c42bc3e3d41d7485b1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 42.94
+      value: 27.689999
       objectReference: {fileID: 0}
     - target: {fileID: 8283826610143341270, guid: 56ee5f32cb9c73c42bc3e3d41d7485b1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.124436855
+      value: 32.624435
       objectReference: {fileID: 0}
     - target: {fileID: 8283826610143341270, guid: 56ee5f32cb9c73c42bc3e3d41d7485b1, type: 3}
       propertyPath: m_LocalPosition.z

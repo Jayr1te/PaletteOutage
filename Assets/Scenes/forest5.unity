@@ -135,6 +135,14 @@ PrefabInstance:
       propertyPath: targetScene
       value: WalljumpRoom
       objectReference: {fileID: 0}
+    - target: {fileID: 8014467630319406398, guid: 77fe8b2272876d64eb0b7fa403e94d0b, type: 3}
+      propertyPath: playerTargetX
+      value: 3.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8014467630319406398, guid: 77fe8b2272876d64eb0b7fa403e94d0b, type: 3}
+      propertyPath: playerTargetY
+      value: -1
+      objectReference: {fileID: 0}
     - target: {fileID: 8678787240622991464, guid: 77fe8b2272876d64eb0b7fa403e94d0b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -38.688427
@@ -15162,7 +15170,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 77fe8b2272876d64eb0b7fa403e94d0b, type: 3}
---- !u!1001 &2071637094
+--- !u!1001 &1719270327
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -15174,17 +15182,13 @@ PrefabInstance:
       propertyPath: canAttack
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 6666173339083748917, guid: e75a84b1840c95a418d90c96eaaa16c7, type: 3}
-      propertyPath: canWallJump
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 8633044756384258836, guid: e75a84b1840c95a418d90c96eaaa16c7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 25.13801
+      value: 7.56692
       objectReference: {fileID: 0}
     - target: {fileID: 8633044756384258836, guid: e75a84b1840c95a418d90c96eaaa16c7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 20.94457
+      value: -2.03641
       objectReference: {fileID: 0}
     - target: {fileID: 8633044756384258836, guid: e75a84b1840c95a418d90c96eaaa16c7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -15237,11 +15241,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 8283826610143341270, guid: 56ee5f32cb9c73c42bc3e3d41d7485b1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 10
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8283826610143341270, guid: 56ee5f32cb9c73c42bc3e3d41d7485b1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.47
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8283826610143341270, guid: 56ee5f32cb9c73c42bc3e3d41d7485b1, type: 3}
       propertyPath: m_LocalPosition.z
@@ -15332,6 +15336,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1978184954169248923, guid: 9fdb002abbdd9b948a9ccf96820724b5, type: 3}
+      propertyPath: cameraHorzBounds.x
+      value: -31
+      objectReference: {fileID: 0}
+    - target: {fileID: 1978184954169248923, guid: 9fdb002abbdd9b948a9ccf96820724b5, type: 3}
+      propertyPath: cameraHorzBounds.y
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1978184954169248923, guid: 9fdb002abbdd9b948a9ccf96820724b5, type: 3}
+      propertyPath: cameraVertBounds.x
+      value: -17
+      objectReference: {fileID: 0}
+    - target: {fileID: 1978184954169248923, guid: 9fdb002abbdd9b948a9ccf96820724b5, type: 3}
+      propertyPath: cameraVertBounds.y
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 9055421640933976416, guid: 9fdb002abbdd9b948a9ccf96820724b5, type: 3}
       propertyPath: m_Name
       value: CameraManager
@@ -15346,8 +15366,8 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 2082455087}
-  - {fileID: 2071637094}
   - {fileID: 2099576124}
   - {fileID: 674538860}
   - {fileID: 1037989921}
   - {fileID: 7972751}
+  - {fileID: 1719270327}
