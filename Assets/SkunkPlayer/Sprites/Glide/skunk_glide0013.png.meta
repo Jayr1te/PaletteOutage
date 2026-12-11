@@ -48,7 +48,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 300
@@ -103,12 +103,12 @@ TextureImporter:
       name: skunk_glide0013_0
       rect:
         serializedVersion: 2
-        x: 19
+        x: 0
         y: 0
-        width: 801
-        height: 298
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 820
+        height: 392
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -125,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 6b1814e677c429b4aad1858876b06563
     internalID: 0
     vertices: []
     indices: 
