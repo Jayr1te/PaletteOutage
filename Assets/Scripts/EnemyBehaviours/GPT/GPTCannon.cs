@@ -81,16 +81,28 @@ public class GPTCannon : EnemyBase
         cannonFire.SendMessage("ReceiveDirection", direction);
     }
 
-    // the CannonAttack animation sends triggers the event to call this method
+    // the CannonAttack animation triggers the event to call this method
     public void Follow()
     {
         animator.Play("CannonPulsate");
         following = true;
     }
 
-    void OnDestroy()
+    // the CannonExplode animations triggers the event to call this method
+    public void Exploded()
     {
-        Destroy(pivot);
         boss.SendMessage("CannonDestroyed", gameObject.name);
+        Destroy(pivot);
+        Destroy(gameObject);
+    }
+
+    protected override void Die(int dmg)
+    {
+        health -= dmg;
+
+        if (health <= 0)
+        {
+            animator.Play("CannonExplode");
+        }
     }
 }
