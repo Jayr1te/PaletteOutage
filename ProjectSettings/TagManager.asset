@@ -45,6 +45,12 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: EnemyBehindPart1
+    uniqueID: 2808023991
+    locked: 0
+  - name: EnemyBehindPart2
+    uniqueID: 2411303415
+    locked: 0
   - name: Enemy
     uniqueID: 4188089081
     locked: 0

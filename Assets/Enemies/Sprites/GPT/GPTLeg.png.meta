@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 01d2e73dcb471c142bdf0ba3e46f7441
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6265981711366753
+    second: GPTLeg_0
+  - first:
+      213: 3743174976157221796
+    second: GPTLeg_1
+  - first:
+      213: -5624021795552372748
+    second: GPTLeg_2
+  - first:
+      213: 5032926751701377430
+    second: GPTLeg_3
+  - first:
+      213: -8014220182657931583
+    second: GPTLeg_4
+  - first:
+      213: -1795777362412634901
+    second: GPTLeg_5
+  - first:
+      213: -2946229482148448506
+    second: GPTLeg_6
+  - first:
+      213: -8714542498671293473
+    second: GPTLeg_7
+  - first:
+      213: 9055565235806635314
+    second: GPTLeg_8
+  - first:
+      213: -266028779931087287
+    second: GPTLeg_9
+  - first:
+      213: 1720103914838743572
+    second: GPTLeg_10
+  - first:
+      213: 580222177559377415
+    second: GPTLeg_11
+  - first:
+      213: -2302644662869981114
+    second: GPTLeg_12
+  - first:
+      213: 3239332013667740013
+    second: GPTLeg_13
+  - first:
+      213: -7643427350633100698
+    second: GPTLeg_14
+  - first:
+      213: 1747849121761564085
+    second: GPTLeg_15
+  - first:
+      213: -4654590025623075097
+    second: GPTLeg_16
+  - first:
+      213: -2886520366967571780
+    second: GPTLeg_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 70
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GPTLeg_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 323
+        width: 85
+        height: 145
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95cce17f1db9eff0800000000000000
+      internalID: -6265981711366753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_1
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 319
+        width: 78
+        height: 149
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a38bf10fcd62f330800000000000000
+      internalID: 3743174976157221796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 315
+        width: 70
+        height: 153
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7db0b69f573f1b0800000000000000
+      internalID: -5624021795552372748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_3
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 311
+        width: 66
+        height: 157
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691a8bf073c88d540800000000000000
+      internalID: 5032926751701377430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_4
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 319
+        width: 66
+        height: 149
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c668ec7435c7c090800000000000000
+      internalID: -8014220182657931583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_5
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 327
+        width: 66
+        height: 141
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: becf4b9d00e1417e0800000000000000
+      internalID: -1795777362412634901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 167
+        width: 89
+        height: 138
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60732c155e3ec17d0800000000000000
+      internalID: -2946229482148448506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_7
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 163
+        width: 82
+        height: 142
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb07a2e4c9bf0780800000000000000
+      internalID: -8714542498671293473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_8
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 159
+        width: 74
+        height: 146
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23581a08a94dbad70800000000000000
+      internalID: 9055565235806635314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_9
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 155
+        width: 70
+        height: 150
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e4d20fb30ee4cf0800000000000000
+      internalID: -266028779931087287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_10
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 163
+        width: 70
+        height: 142
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ad8b4a5690fd710800000000000000
+      internalID: 1720103914838743572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_11
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 171
+        width: 69
+        height: 134
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706fa301ffc5d0800800000000000000
+      internalID: 580222177559377415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11
+        width: 89
+        height: 130
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6488fa901ec5b00e0800000000000000
+      internalID: -2302644662869981114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_13
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 7
+        width: 82
+        height: 134
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d696730cd4b64fc20800000000000000
+      internalID: 3239332013667740013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_14
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 3
+        width: 74
+        height: 138
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a420b32571de590800000000000000
+      internalID: -7643427350633100698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_15
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 0
+        width: 70
+        height: 141
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b59397048b914810800000000000000
+      internalID: 1747849121761564085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_16
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 7
+        width: 70
+        height: 134
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e609a36803976fb0800000000000000
+      internalID: -4654590025623075097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GPTLeg_17
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 15
+        width: 69
+        height: 126
+      alignment: 3
+      pivot: {x: 1, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbab7f9050501f7d0800000000000000
+      internalID: -2886520366967571780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1e94324ca3d147249bfc17fa9c2f2a8f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GPTLeg_0: -6265981711366753
+      GPTLeg_1: 3743174976157221796
+      GPTLeg_10: 1720103914838743572
+      GPTLeg_11: 580222177559377415
+      GPTLeg_12: -2302644662869981114
+      GPTLeg_13: 3239332013667740013
+      GPTLeg_14: -7643427350633100698
+      GPTLeg_15: 1747849121761564085
+      GPTLeg_16: -4654590025623075097
+      GPTLeg_17: -2886520366967571780
+      GPTLeg_2: -5624021795552372748
+      GPTLeg_3: 5032926751701377430
+      GPTLeg_4: -8014220182657931583
+      GPTLeg_5: -1795777362412634901
+      GPTLeg_6: -2946229482148448506
+      GPTLeg_7: -8714542498671293473
+      GPTLeg_8: 9055565235806635314
+      GPTLeg_9: -266028779931087287
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
