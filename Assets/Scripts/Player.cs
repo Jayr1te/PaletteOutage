@@ -28,14 +28,18 @@ public class Player : MonoBehaviour
 
     public GameObject CameraObject;
 
+    GameObject player;
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        player = GameObject.Find("Player");
+
         // Get Rigidbody2D and BoxCollider2D and store them in easy to access variables
         // This is to make code cleaner hopefully
         rb = GetComponent<Rigidbody2D>();
         boxCollider = GetComponent<BoxCollider2D>();
-        animator = GetComponent<Animator>();
+        animator = player.GetComponent<Animator>();
 
         moveAction = InputSystem.actions.FindAction("Move");
         jumpAction = InputSystem.actions.FindAction("Jump");
@@ -203,6 +207,9 @@ public class Player : MonoBehaviour
 
                 maxSpeed = 8.0f;
                 animator.SetBool("OnFloor",false);
+                player.GetComponent<Animator>().Play("Glide");
+                Debug.Log("gliding");
+
                 maxFallSpeed = -2.0f;
                 rb.linearVelocityX += 8.0f * Time.deltaTime * direction;
                 rb.linearVelocityY -= gravity * Time.deltaTime; // Apply gravity
@@ -260,6 +267,9 @@ public class Player : MonoBehaviour
 
                 maxSpeed = 6.0f;
                 animator.SetBool("OnFloor",false);
+                gameObject.GetComponent<Animator>().Play("Wall");
+                Debug.Log("on wall");
+
                 maxFallSpeed = -2.5f;
                 rb.linearVelocityY -= gravity * Time.deltaTime; // Apply gravity
 
