@@ -63,6 +63,7 @@ public class Player : MonoBehaviour
 
                 maxSpeed = 6.0f;
                 animator.SetBool("OnFloor",true);
+                animator.SetBool("onWall",false);
                 audioSource.PlayOneShot(swingSound);
 
                 rb.linearVelocityY = 0.0f;
@@ -138,6 +139,7 @@ public class Player : MonoBehaviour
 
                 maxSpeed = 6.0f;
                 animator.SetBool("OnFloor",false);
+                animator.SetBool("onWall",false);
                 maxFallSpeed = -20.0f;
                 rb.linearVelocityY -= gravity * Time.deltaTime; // Apply gravity
 
@@ -207,6 +209,7 @@ public class Player : MonoBehaviour
 
                 maxSpeed = 8.0f;
                 animator.SetBool("OnFloor",false);
+                animator.SetBool("onWall",false);
                 player.GetComponent<Animator>().Play("Glide");
                 Debug.Log("gliding");
 
@@ -268,6 +271,7 @@ public class Player : MonoBehaviour
                 maxSpeed = 6.0f;
                 animator.SetBool("OnFloor",false);
                 gameObject.GetComponent<Animator>().Play("Wall");
+                animator.SetBool("onWall",true);
                 Debug.Log("on wall");
 
                 maxFallSpeed = -2.5f;
@@ -354,7 +358,7 @@ public class Player : MonoBehaviour
             boxCollider.bounds.size,
             0.0f,
             Vector2.right * direction,
-            0.05f,
+            0.1f,
             64
         );
 
