@@ -126,7 +126,7 @@ public class Player : MonoBehaviour
 
                 if (jumpAction.WasPressedThisFrame())
                 {
-                    rb.linearVelocityY += 10.0f;
+                    rb.linearVelocityY += 9.5f;
                     audioSource.PlayOneShot(jumpSound);
                     state = 1;
                     break;
@@ -327,7 +327,7 @@ public class Player : MonoBehaviour
 
                 if (jumpAction.WasPressedThisFrame())
                 {
-                    rb.linearVelocityY = 7.5f;
+                    rb.linearVelocityY = 9.5f;
                     rb.linearVelocityX = 8.0f * -direction;
                     direction = -direction;
                     state = 1;
