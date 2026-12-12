@@ -47,5 +47,26 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/forest7.unity
     guid: 44dcf993bbda68042b6ac9e021505788
+  - enabled: 1
+    path: Assets/Scenes/factory1.unity
+    guid: 9f86a615537b48149902bd6917fa99eb
+  - enabled: 1
+    path: Assets/Scenes/factory2.unity
+    guid: 701dd74bbe6964f44a46b8bab9b8dd4b
+  - enabled: 1
+    path: Assets/Scenes/factory3.unity
+    guid: cb2ec7ef80e82ba438c6be3614e2e2d4
+  - enabled: 1
+    path: Assets/Scenes/factory4.unity
+    guid: a8c4cbc98f40b7a4bae7db8c43cefe28
+  - enabled: 1
+    path: Assets/Scenes/factory5.unity
+    guid: f7b9821a13f45614a8bedb5f7a775f7d
+  - enabled: 1
+    path: Assets/Scenes/factory6.unity
+    guid: 4699da95abaed964dba80596f84f95e1
+  - enabled: 1
+    path: Assets/Scenes/factory7.unity
+    guid: 5a389064be577e240a6d0f09e020e5b2
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

@@ -8782,6 +8782,9 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 2
     m_Data: {fileID: 11400000, guid: 7d9296727d0bcd542907c3e986670064, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 11400000, guid: fb62999843e7bf644ac29dd1cc92c292, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
     m_RefCount: 60
@@ -8813,6 +8816,9 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 2
     m_Data: {fileID: -1956996737, guid: 37794191ba4a0a242af8c84e8051c823, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: -2082673472, guid: 84fb24e018a5bf941b91252ad2611f58, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
     m_RefCount: 775

@@ -5,6 +5,7 @@ public class UpgradeObject : MonoBehaviour
 
     public bool giveAttack = false;
     public bool giveWalljump = false;
+    public bool giveGlide = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -15,6 +16,11 @@ public class UpgradeObject : MonoBehaviour
         }
 
         if (giveWalljump && RoomManager.Instance.canWallJump)
+        {
+            Destroy(gameObject);
+        }
+
+        if (giveGlide && RoomManager.Instance.canGlide)
         {
             Destroy(gameObject);
         }
@@ -42,6 +48,11 @@ public class UpgradeObject : MonoBehaviour
             if (giveWalljump)
             {
                 RoomManager.Instance.canWallJump = true;
+            }
+
+            if (giveGlide)
+            {
+                RoomManager.Instance.canGlide = true;
             }
 
             Destroy(gameObject);
