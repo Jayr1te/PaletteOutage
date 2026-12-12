@@ -1,25 +1,36 @@
 using UnityEngine;
+using System.Collections;
 using UnityEngine.SceneManagement;
 
 public class MenuButtons : MonoBehaviour
 {
+    public AudioSource audioSource;
+    public AudioClip selectionSound;
+    public float actionDelay = 1f;
+
     public void startGame()
     {
-        SceneManager.LoadScene(4);
+        StartCoroutine(PlaySoundAndAct(selectionSound, 4));
     }
 
     public void optionsList()
     {
-        SceneManager.LoadScene(1);
+        StartCoroutine(PlaySoundAndAct(selectionSound, 1));
     }
 
     public void creditsList()
     {
-        SceneManager.LoadScene(2);
+        StartCoroutine(PlaySoundAndAct(selectionSound, 2));
     }
 
     public void backToMain()
     {
-        SceneManager.LoadScene(0);
+        StartCoroutine(PlaySoundAndAct(selectionSound, 0));
+    }
+    private IEnumerator PlaySoundAndAct(AudioClip clip, int sceneIndex)
+    {
+        audioSource.PlayOneShot(clip);
+        yield return new WaitForSeconds(actionDelay);
+        SceneManager.LoadScene(sceneIndex);
     }
 }
