@@ -27,6 +27,7 @@ public class Player : MonoBehaviour
     private InputAction attackAction;
 
     public GameObject CameraObject;
+    public GlobalInt PlayerHealth;
 
     GameObject player;
     
@@ -48,6 +49,11 @@ public class Player : MonoBehaviour
         if (RoomManager.Instance.playerSpawnSet)
         {
             transform.position = new Vector3(RoomManager.Instance.playerSpawnX,RoomManager.Instance.playerSpawnY,0);
+        }
+
+        if (PlayerHealth.i <= 0)
+        {
+            PlayerHealth.i = 6;
         }
 
     }
@@ -346,7 +352,7 @@ public class Player : MonoBehaviour
         float cameraX = Mathf.Clamp(CameraObject.transform.position.x,CameraManager.Instance.cameraHorzBounds.x,CameraManager.Instance.cameraHorzBounds.y);
         float cameraY = Mathf.Clamp(CameraObject.transform.position.y,CameraManager.Instance.cameraVertBounds.x,CameraManager.Instance.cameraVertBounds.y);
         CameraObject.transform.position = new Vector3(cameraX,cameraY,-10);
-        print("a");
+        
 
     }
 
@@ -409,4 +415,13 @@ public class Player : MonoBehaviour
         }
         return false;
     }
+
+    public void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Enemy"))
+        {
+            print("ouch");
+        }
+    }
+
 }

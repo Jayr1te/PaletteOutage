@@ -25,8 +25,6 @@ public class RoomTransition : MonoBehaviour
     void OnTriggerEnter2D(Collider2D other)
     {
 
-        print("a");
-
         if (other.CompareTag("Player"))
         {
 
