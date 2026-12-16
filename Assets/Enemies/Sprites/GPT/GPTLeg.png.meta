@@ -168,9 +168,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 323
-        width: 85
-        height: 145
+        y: 324
+        width: 84
+        height: 144
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -189,10 +189,10 @@ TextureImporter:
       name: GPTLeg_1
       rect:
         serializedVersion: 2
-        x: 95
-        y: 319
-        width: 78
-        height: 149
+        x: 96
+        y: 320
+        width: 76
+        height: 148
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -211,10 +211,10 @@ TextureImporter:
       name: GPTLeg_2
       rect:
         serializedVersion: 2
-        x: 191
-        y: 315
-        width: 70
-        height: 153
+        x: 192
+        y: 316
+        width: 68
+        height: 152
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -233,10 +233,10 @@ TextureImporter:
       name: GPTLeg_3
       rect:
         serializedVersion: 2
-        x: 283
-        y: 311
-        width: 66
-        height: 157
+        x: 284
+        y: 312
+        width: 64
+        height: 156
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -255,10 +255,10 @@ TextureImporter:
       name: GPTLeg_4
       rect:
         serializedVersion: 2
-        x: 371
-        y: 319
-        width: 66
-        height: 149
+        x: 372
+        y: 320
+        width: 64
+        height: 148
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -277,10 +277,10 @@ TextureImporter:
       name: GPTLeg_5
       rect:
         serializedVersion: 2
-        x: 459
-        y: 327
-        width: 66
-        height: 141
+        x: 460
+        y: 328
+        width: 64
+        height: 140
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -300,9 +300,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 167
-        width: 89
-        height: 138
+        y: 168
+        width: 88
+        height: 136
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -321,10 +321,10 @@ TextureImporter:
       name: GPTLeg_7
       rect:
         serializedVersion: 2
-        x: 95
-        y: 163
-        width: 82
-        height: 142
+        x: 96
+        y: 164
+        width: 80
+        height: 140
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -343,10 +343,10 @@ TextureImporter:
       name: GPTLeg_8
       rect:
         serializedVersion: 2
-        x: 191
-        y: 159
-        width: 74
-        height: 146
+        x: 192
+        y: 160
+        width: 72
+        height: 144
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -365,10 +365,10 @@ TextureImporter:
       name: GPTLeg_9
       rect:
         serializedVersion: 2
-        x: 283
-        y: 155
-        width: 70
-        height: 150
+        x: 284
+        y: 156
+        width: 68
+        height: 148
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -387,10 +387,10 @@ TextureImporter:
       name: GPTLeg_10
       rect:
         serializedVersion: 2
-        x: 371
-        y: 163
-        width: 70
-        height: 142
+        x: 372
+        y: 164
+        width: 68
+        height: 140
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -409,10 +409,10 @@ TextureImporter:
       name: GPTLeg_11
       rect:
         serializedVersion: 2
-        x: 459
-        y: 171
-        width: 69
-        height: 134
+        x: 460
+        y: 172
+        width: 68
+        height: 132
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -432,9 +432,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 11
-        width: 89
-        height: 130
+        y: 12
+        width: 88
+        height: 128
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -453,10 +453,10 @@ TextureImporter:
       name: GPTLeg_13
       rect:
         serializedVersion: 2
-        x: 95
-        y: 7
-        width: 82
-        height: 134
+        x: 96
+        y: 8
+        width: 80
+        height: 132
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -475,10 +475,10 @@ TextureImporter:
       name: GPTLeg_14
       rect:
         serializedVersion: 2
-        x: 191
-        y: 3
-        width: 74
-        height: 138
+        x: 192
+        y: 4
+        width: 72
+        height: 136
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -497,10 +497,10 @@ TextureImporter:
       name: GPTLeg_15
       rect:
         serializedVersion: 2
-        x: 283
+        x: 284
         y: 0
-        width: 70
-        height: 141
+        width: 68
+        height: 140
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -519,10 +519,10 @@ TextureImporter:
       name: GPTLeg_16
       rect:
         serializedVersion: 2
-        x: 371
-        y: 7
-        width: 70
-        height: 134
+        x: 372
+        y: 8
+        width: 68
+        height: 132
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -541,10 +541,10 @@ TextureImporter:
       name: GPTLeg_17
       rect:
         serializedVersion: 2
-        x: 459
-        y: 15
-        width: 69
-        height: 126
+        x: 460
+        y: 16
+        width: 68
+        height: 124
       alignment: 3
       pivot: {x: 1, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
