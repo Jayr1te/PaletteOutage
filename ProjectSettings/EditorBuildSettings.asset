@@ -68,5 +68,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/factory7.unity
     guid: 5a389064be577e240a6d0f09e020e5b2
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 6dbfa38b448cc9f4a8df66c0a110574b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

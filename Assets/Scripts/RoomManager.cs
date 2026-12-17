@@ -6,9 +6,9 @@ public class RoomManager : MonoBehaviour
 
     public static RoomManager Instance { get; private set; }
 
-    public bool canAttack = false;
-    public bool canGlide = false;
-    public bool canWallJump = false;
+    //public bool canAttack = false;
+    //public bool canGlide = false;
+    //public bool canWallJump = false;
 
     public bool playerSpawnSet = false;
     public float playerSpawnX = 0;

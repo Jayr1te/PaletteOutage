@@ -10312,11 +10312,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1978184954169248923, guid: 9fdb002abbdd9b948a9ccf96820724b5, type: 3}
       propertyPath: cameraHorzBounds.x
-      value: 5
+      value: 6.5
       objectReference: {fileID: 0}
     - target: {fileID: 1978184954169248923, guid: 9fdb002abbdd9b948a9ccf96820724b5, type: 3}
       propertyPath: cameraHorzBounds.y
-      value: 54
+      value: 52
       objectReference: {fileID: 0}
     - target: {fileID: 1978184954169248923, guid: 9fdb002abbdd9b948a9ccf96820724b5, type: 3}
       propertyPath: cameraVertBounds.x

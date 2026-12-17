@@ -16205,7 +16205,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1978184954169248923, guid: 9fdb002abbdd9b948a9ccf96820724b5, type: 3}
       propertyPath: cameraHorzBounds.x
-      value: -30
+      value: -29
       objectReference: {fileID: 0}
     - target: {fileID: 1978184954169248923, guid: 9fdb002abbdd9b948a9ccf96820724b5, type: 3}
       propertyPath: cameraHorzBounds.y

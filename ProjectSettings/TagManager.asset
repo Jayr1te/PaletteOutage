@@ -8,6 +8,8 @@ TagManager:
   - FireBreakable
   - Enemy
   - Ground
+  - EnemyHitbox
+  - Projectile
   layers:
   - Default
   - TransparentFX
@@ -21,7 +23,7 @@ TagManager:
   - PlayerFireAttack
   - Aggro
   - RoomTransition
-  - 
+  - EnemyHitbox
   - 
   - 
   - 

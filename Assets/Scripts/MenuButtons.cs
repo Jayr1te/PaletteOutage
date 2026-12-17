@@ -8,8 +8,19 @@ public class MenuButtons : MonoBehaviour
     public AudioClip selectionSound;
     public float actionDelay = 1f;
 
+    public GlobalBool CanAttack;
+    public GlobalBool CanGlide;
+    public GlobalBool CanWalljump;
+
     public void startGame()
     {
+        CanAttack.b = false;
+        CanWalljump.b = false;
+        CanGlide.b = false;
+        if (RoomManager.Instance != null)
+        {
+            RoomManager.Instance.playerSpawnSet = false;
+        }
         StartCoroutine(PlaySoundAndAct(selectionSound, 4));
     }
 

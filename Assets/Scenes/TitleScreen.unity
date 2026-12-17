@@ -1501,6 +1501,9 @@ MonoBehaviour:
   audioSource: {fileID: 1505274478}
   selectionSound: {fileID: 8300000, guid: d5bc13b35d1d90f47a63ca45f9527a99, type: 3}
   actionDelay: 1
+  CanAttack: {fileID: 11400000, guid: 016185d478fec28468ff8f01b5a69b9f, type: 2}
+  CanGlide: {fileID: 11400000, guid: c63ffc84ed9ddc544a54145047ba314d, type: 2}
+  CanWalljump: {fileID: 11400000, guid: a3688980bb514134eb632c149f58146c, type: 2}
 --- !u!82 &1505274478
 AudioSource:
   m_ObjectHideFlags: 0

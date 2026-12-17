@@ -7,20 +7,24 @@ public class UpgradeObject : MonoBehaviour
     public bool giveWalljump = false;
     public bool giveGlide = false;
 
+    public GlobalBool CanAttack;
+    public GlobalBool CanGlide;
+    public GlobalBool CanWalljump;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        if (giveAttack && RoomManager.Instance.canAttack)
+        if (giveAttack && CanAttack.b)
         {
             Destroy(gameObject);
         }
 
-        if (giveWalljump && RoomManager.Instance.canWallJump)
+        if (giveWalljump && CanWalljump.b)
         {
             Destroy(gameObject);
         }
 
-        if (giveGlide && RoomManager.Instance.canGlide)
+        if (giveGlide && CanGlide.b)
         {
             Destroy(gameObject);
         }
@@ -42,17 +46,17 @@ public class UpgradeObject : MonoBehaviour
             
             if (giveAttack)
             {
-                RoomManager.Instance.canAttack = true;
+                CanAttack.b = true;
             }
 
             if (giveWalljump)
             {
-                RoomManager.Instance.canWallJump = true;
+                CanWalljump.b = true;
             }
 
             if (giveGlide)
             {
-                RoomManager.Instance.canGlide = true;
+                CanGlide.b = true;
             }
 
             Destroy(gameObject);
