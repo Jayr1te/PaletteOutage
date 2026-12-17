@@ -15298,6 +15298,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &823710485
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 355367414134830470, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_Name
+      value: RoboGoomba
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -10.224892
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.2466515
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
 --- !u!1 &890857039
 GameObject:
   m_ObjectHideFlags: 0
@@ -16037,6 +16094,63 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1001 &1107790710
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 355367414134830470, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_Name
+      value: RoboGoomba (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -14.354797
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -19.514523
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8891868485566539699, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 98dde16544535df43b6700e49b651fbf, type: 3}
 --- !u!1001 &1719270327
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16106,13 +16220,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 168415517415782474, guid: 56ee5f32cb9c73c42bc3e3d41d7485b1, type: 3}
+      propertyPath: setRespawnRoom
+      value: forest4
+      objectReference: {fileID: 0}
     - target: {fileID: 8283826610143341270, guid: 56ee5f32cb9c73c42bc3e3d41d7485b1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 9.76
       objectReference: {fileID: 0}
     - target: {fileID: 8283826610143341270, guid: 56ee5f32cb9c73c42bc3e3d41d7485b1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.58
       objectReference: {fileID: 0}
     - target: {fileID: 8283826610143341270, guid: 56ee5f32cb9c73c42bc3e3d41d7485b1, type: 3}
       propertyPath: m_LocalPosition.z
@@ -16240,3 +16358,5 @@ SceneRoots:
   - {fileID: 1719270327}
   - {fileID: 890857041}
   - {fileID: 684955482}
+  - {fileID: 823710485}
+  - {fileID: 1107790710}

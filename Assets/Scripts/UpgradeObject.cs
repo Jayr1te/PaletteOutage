@@ -10,6 +10,7 @@ public class UpgradeObject : MonoBehaviour
     public GlobalBool CanAttack;
     public GlobalBool CanGlide;
     public GlobalBool CanWalljump;
+    public GlobalInt PlayerHealth;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -44,6 +45,8 @@ public class UpgradeObject : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             
+            PlayerHealth.i = 6;
+
             if (giveAttack)
             {
                 CanAttack.b = true;
