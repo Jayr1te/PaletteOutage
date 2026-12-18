@@ -11,12 +11,14 @@ public class MenuButtons : MonoBehaviour
     public GlobalBool CanAttack;
     public GlobalBool CanGlide;
     public GlobalBool CanWalljump;
+    public GlobalInt PlayerHealth;
 
     public void startGame()
     {
         CanAttack.b = false;
         CanWalljump.b = false;
         CanGlide.b = false;
+        PlayerHealth.i = 6;
         if (RoomManager.Instance != null)
         {
             RoomManager.Instance.playerSpawnSet = false;
