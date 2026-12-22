@@ -83,5 +83,6 @@ public class EnemyBase : MonoBehaviour
         {
             Die(1);
         }
+
     }
 }

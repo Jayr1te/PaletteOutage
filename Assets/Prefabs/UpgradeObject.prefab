@@ -181,3 +181,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeObject
   giveAttack: 0
+  giveWalljump: 0
+  giveGlide: 0
+  CanAttack: {fileID: 11400000, guid: 016185d478fec28468ff8f01b5a69b9f, type: 2}
+  CanGlide: {fileID: 11400000, guid: c63ffc84ed9ddc544a54145047ba314d, type: 2}
+  CanWalljump: {fileID: 11400000, guid: a3688980bb514134eb632c149f58146c, type: 2}
+  PlayerHealth: {fileID: 11400000, guid: e72c8b618790dbc49896ff7cc05daf72, type: 2}

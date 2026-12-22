@@ -23,5 +23,53 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/AttackUpgradeRoom.unity
     guid: eda1338f385f3f240ab0562d19acffbb
+  - enabled: 1
+    path: Assets/Scenes/forest1.unity
+    guid: af51a554db5b0fb4f95ad41a1f037226
+  - enabled: 1
+    path: Assets/Scenes/forest2.unity
+    guid: 1ff90da765995f0429526dd798df75a8
+  - enabled: 1
+    path: Assets/Scenes/forest3.unity
+    guid: 3078d19e0a8d75445bac12422d9b9b39
+  - enabled: 1
+    path: Assets/Scenes/forest4.unity
+    guid: 966e2939f3188a54898d7bf1854e55d7
+  - enabled: 1
+    path: Assets/Scenes/forest5.unity
+    guid: 41bb4f5d029d3694db7049518476195b
+  - enabled: 1
+    path: Assets/Scenes/WalljumpRoom.unity
+    guid: 2dd33285ec54c104f82e5a641d0d4063
+  - enabled: 1
+    path: Assets/Scenes/forest6.unity
+    guid: 525fabd87618cc7499626c69552f7eb3
+  - enabled: 1
+    path: Assets/Scenes/forest7.unity
+    guid: 44dcf993bbda68042b6ac9e021505788
+  - enabled: 1
+    path: Assets/Scenes/factory1.unity
+    guid: 9f86a615537b48149902bd6917fa99eb
+  - enabled: 1
+    path: Assets/Scenes/factory2.unity
+    guid: 701dd74bbe6964f44a46b8bab9b8dd4b
+  - enabled: 1
+    path: Assets/Scenes/factory3.unity
+    guid: cb2ec7ef80e82ba438c6be3614e2e2d4
+  - enabled: 1
+    path: Assets/Scenes/factory4.unity
+    guid: a8c4cbc98f40b7a4bae7db8c43cefe28
+  - enabled: 1
+    path: Assets/Scenes/factory5.unity
+    guid: f7b9821a13f45614a8bedb5f7a775f7d
+  - enabled: 1
+    path: Assets/Scenes/factory6.unity
+    guid: 4699da95abaed964dba80596f84f95e1
+  - enabled: 1
+    path: Assets/Scenes/factory7.unity
+    guid: 5a389064be577e240a6d0f09e020e5b2
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 6dbfa38b448cc9f4a8df66c0a110574b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

@@ -137,7 +137,7 @@ BoxCollider2D:
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 8183
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -185,7 +185,6 @@ MonoBehaviour:
   health: 0
   damage: 0
   speed: 2
-  player: {fileID: 0}
 --- !u!95 &8434131333554678020
 Animator:
   serializedVersion: 7

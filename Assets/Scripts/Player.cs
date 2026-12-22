@@ -1,7 +1,9 @@
 using System;
 using System.Data;
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class Player : MonoBehaviour
 {
@@ -11,6 +13,7 @@ public class Player : MonoBehaviour
     private Rigidbody2D rb;
     private BoxCollider2D boxCollider;
     private Animator animator;
+    private SpriteRenderer sprite;
 
     public AudioSource audioSource;
     public AudioClip swingSound;
@@ -26,9 +29,18 @@ public class Player : MonoBehaviour
     private InputAction jumpAction;
     private InputAction attackAction;
 
+    public GameObject CameraObject;
+    public GlobalInt PlayerHealth;
+    public GlobalBool CanAttack;
+    public GlobalBool CanGlide;
+    public GlobalBool CanWalljump;
+    public GlobalString RespawnScene;
+    public String setRespawnRoom = "Start";
+    public TMP_Text healthText;
+    private float invTime = 0;
 
     GameObject player;
-
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -39,10 +51,24 @@ public class Player : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         boxCollider = GetComponent<BoxCollider2D>();
         animator = player.GetComponent<Animator>();
+        sprite = GetComponent<SpriteRenderer>();
 
         moveAction = InputSystem.actions.FindAction("Move");
         jumpAction = InputSystem.actions.FindAction("Jump");
         attackAction = InputSystem.actions.FindAction("Attack");
+
+        RespawnScene.str = setRespawnRoom;
+
+        if (RoomManager.Instance.playerSpawnSet)
+        {
+            transform.position = new Vector3(RoomManager.Instance.playerSpawnX,RoomManager.Instance.playerSpawnY,0);
+        }
+
+        if (PlayerHealth.i <= 0)
+        {
+            PlayerHealth.i = 6;
+        }
+
     }
 
     // Update is called once per frame
@@ -56,6 +82,7 @@ public class Player : MonoBehaviour
 
                 maxSpeed = 6.0f;
                 animator.SetBool("OnFloor",true);
+                animator.SetBool("onWall",false);
                 audioSource.PlayOneShot(swingSound);
 
                 rb.linearVelocityY = 0.0f;
@@ -111,14 +138,14 @@ public class Player : MonoBehaviour
                     break;
                 }
 
-                if (attackAction.WasPressedThisFrame() && RoomManager.Instance.canAttack)
+                if (attackAction.WasPressedThisFrame() && CanAttack.b)
                 {
                     animator.SetBool("StartAttack",true);
                 }
 
                 if (jumpAction.WasPressedThisFrame())
                 {
-                    rb.linearVelocityY += 10.0f;
+                    rb.linearVelocityY += 9.5f;
                     audioSource.PlayOneShot(jumpSound);
                     state = 1;
                     break;
@@ -131,6 +158,7 @@ public class Player : MonoBehaviour
 
                 maxSpeed = 6.0f;
                 animator.SetBool("OnFloor",false);
+                animator.SetBool("onWall",false);
                 maxFallSpeed = -20.0f;
                 rb.linearVelocityY -= gravity * Time.deltaTime; // Apply gravity
 
@@ -177,19 +205,19 @@ public class Player : MonoBehaviour
                     rb.linearVelocityY = maxFallSpeed;
                 }
 
-                if (attackAction.WasPressedThisFrame() && RoomManager.Instance.canAttack)
+                if (attackAction.WasPressedThisFrame() && CanAttack.b)
                 {
                     animator.SetBool("StartAttack",true);
                 }
 
-                if (jumpAction.WasPressedThisFrame() && RoomManager.Instance.canGlide)
+                if (jumpAction.WasPressedThisFrame() && CanGlide.b)
                 {
                     rb.linearVelocityY = 5.0f;
                     state = 2;
                     break;
                 }
 
-                if(rb.linearVelocityY < 0 && checkWall() && RoomManager.Instance.canWallJump)
+                if(rb.linearVelocityY < 0 && checkWall() && CanWalljump.b)
                 {
                     state = 3;
                 }
@@ -200,6 +228,7 @@ public class Player : MonoBehaviour
 
                 maxSpeed = 8.0f;
                 animator.SetBool("OnFloor",false);
+                animator.SetBool("onWall",false);
                 player.GetComponent<Animator>().Play("Glide");
                 Debug.Log("gliding");
 
@@ -243,13 +272,13 @@ public class Player : MonoBehaviour
                     rb.linearVelocityY = maxFallSpeed;
                 }
 
-                if (attackAction.WasPressedThisFrame() && RoomManager.Instance.canAttack)
+                if (attackAction.WasPressedThisFrame() && CanAttack.b)
                 {
                     animator.SetBool("StartAttack",true);
                     state = 1;
                 }
 
-                if(rb.linearVelocityY < 0 && checkWall() && RoomManager.Instance.canWallJump)
+                if(rb.linearVelocityY < 0 && checkWall() && CanWalljump.b)
                 {
                     state = 3;
                 }
@@ -261,6 +290,7 @@ public class Player : MonoBehaviour
                 maxSpeed = 6.0f;
                 animator.SetBool("OnFloor",false);
                 gameObject.GetComponent<Animator>().Play("Wall");
+                animator.SetBool("onWall",true);
                 Debug.Log("on wall");
 
                 maxFallSpeed = -2.5f;
@@ -316,7 +346,7 @@ public class Player : MonoBehaviour
 
                 if (jumpAction.WasPressedThisFrame())
                 {
-                    rb.linearVelocityY = 7.5f;
+                    rb.linearVelocityY = 9.5f;
                     rb.linearVelocityX = 8.0f * -direction;
                     direction = -direction;
                     state = 1;
@@ -331,6 +361,29 @@ public class Player : MonoBehaviour
         animator.SetFloat("xVel",rb.linearVelocityX);
         animator.SetFloat("yVel",rb.linearVelocityY);
 
+        CameraObject.transform.position = new Vector3(transform.position.x,transform.position.y,-10);
+        float cameraX = Mathf.Clamp(CameraObject.transform.position.x,CameraManager.Instance.cameraHorzBounds.x,CameraManager.Instance.cameraHorzBounds.y);
+        float cameraY = Mathf.Clamp(CameraObject.transform.position.y,CameraManager.Instance.cameraVertBounds.x,CameraManager.Instance.cameraVertBounds.y);
+        CameraObject.transform.position = new Vector3(cameraX,cameraY,-10);
+
+        if (invTime > 0)
+        {
+            invTime -= Time.deltaTime;
+            sprite.color = new Color(1,1,1,0.5f);
+        }
+        else
+        {
+            sprite.color = new Color(1,1,1,1);
+        }
+
+        if (PlayerHealth.i == 0)
+        {
+            SceneManager.LoadScene("GameOver");
+        }
+
+        healthText.text = "Health - " + PlayerHealth.i.ToString() + " / 6";
+        
+
     }
 
     private bool checkWall()
@@ -341,7 +394,7 @@ public class Player : MonoBehaviour
             boxCollider.bounds.size,
             0.0f,
             Vector2.right * direction,
-            0.05f,
+            0.1f,
             64
         );
 
@@ -392,4 +445,23 @@ public class Player : MonoBehaviour
         }
         return false;
     }
+
+    public void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Enemy") && invTime <= 0)
+        {
+            print("ouch");
+            PlayerHealth.i -= 1;
+            invTime = 1.5f;
+        }
+
+        if (other.CompareTag("Projectile") && invTime <= 0)
+        {
+            print("ouch");
+            PlayerHealth.i -= 1;
+            invTime = 1.5f;
+            Destroy(other.gameObject);
+        }
+    }
+
 }

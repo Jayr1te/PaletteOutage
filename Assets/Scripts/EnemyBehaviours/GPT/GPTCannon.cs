@@ -25,7 +25,7 @@ public class GPTCannon : EnemyBase
     }
 
     // Update is called once per frame
-    void Update()
+    void FixedUpdate()
     {
         if (following)
         {
@@ -41,7 +41,9 @@ public class GPTCannon : EnemyBase
             // the higher the speed, the higher error needs to be for the cannons to not jitter
             // however, a higher speed makes up for a larger error, so it's fiiiiiineee
             if (!CloseEnough(c_angle, p_angle, error)) {
-                pivotBody.angularVelocity = p_angle - c_angle < 0 ? -speed : speed;
+                // I unfortunately have to forcibly rotate the cannons because the rigid bodies don't wanna play nice
+                pivot.transform.Rotate(Vector3.forward * Time.deltaTime * (p_angle - c_angle < 0 ? -speed : speed));
+                // pivotBody.angularVelocity = p_angle - c_angle < 0 ? -speed : speed;
             } else
             {
                 pivotBody.angularVelocity = 0;
@@ -81,16 +83,28 @@ public class GPTCannon : EnemyBase
         cannonFire.SendMessage("ReceiveDirection", direction);
     }
 
-    // the CannonAttack animation sends triggers the event to call this method
+    // the CannonAttack animation triggers the event to call this method
     public void Follow()
     {
         animator.Play("CannonPulsate");
         following = true;
     }
 
-    void OnDestroy()
+    // the CannonExplode animations triggers the event to call this method
+    public void Exploded()
     {
-        Destroy(pivot);
         boss.SendMessage("CannonDestroyed", gameObject.name);
+        Destroy(pivot);
+        Destroy(gameObject);
+    }
+
+    protected override void Die(int dmg)
+    {
+        health -= dmg;
+
+        if (health <= 0)
+        {
+            animator.Play("CannonExplode");
+        }
     }
 }
