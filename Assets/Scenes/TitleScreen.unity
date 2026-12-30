@@ -292,7 +292,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -91.4, y: -10}
+  m_AnchoredPosition: {x: -144.65, y: -16}
   m_SizeDelta: {x: 192.3, y: 74.37}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &74593471
@@ -446,7 +446,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Options
+  m_text: About Us
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ec7f831600303ac4f992df30ce8e021a, type: 2}
   m_sharedMaterial: {fileID: -1339160704377720227, guid: ec7f831600303ac4f992df30ce8e021a, type: 2}
@@ -697,7 +697,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 30.8, y: 11.6}
+  m_AnchoredPosition: {x: 42, y: 11.6}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &881825680
@@ -836,7 +836,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -82, y: -200.8}
+  m_AnchoredPosition: {x: -137, y: -337}
   m_SizeDelta: {x: 177, y: 65.63}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &907395975
@@ -882,7 +882,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 907395976}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1505274477}
+        m_TargetAssemblyTypeName: MenuButtons, Assembly-CSharp
+        m_MethodName: quitGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &907395976
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1094,7 +1106,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -110, y: -115}
+  m_AnchoredPosition: {x: -177, y: -190}
   m_SizeDelta: {x: 179.75, y: 59.07}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1277949321
@@ -1499,11 +1511,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuButtons
   audioSource: {fileID: 1505274478}
-  selectionSound: {fileID: 8300000, guid: d5bc13b35d1d90f47a63ca45f9527a99, type: 3}
+  selectionSound: {fileID: 8300000, guid: 04bdf96695ce97a4ba34f20f849aec76, type: 3}
   actionDelay: 1
   CanAttack: {fileID: 11400000, guid: 016185d478fec28468ff8f01b5a69b9f, type: 2}
   CanGlide: {fileID: 11400000, guid: c63ffc84ed9ddc544a54145047ba314d, type: 2}
   CanWalljump: {fileID: 11400000, guid: a3688980bb514134eb632c149f58146c, type: 2}
+  PlayerHealth: {fileID: 0}
 --- !u!82 &1505274478
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1637,7 +1650,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -84.6, y: 82.5}
+  m_AnchoredPosition: {x: -137, y: 139}
   m_SizeDelta: {x: 213.59, y: 59.07}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1595782019

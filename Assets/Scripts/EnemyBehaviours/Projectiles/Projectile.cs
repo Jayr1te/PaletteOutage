@@ -36,10 +36,10 @@ public class Projectile : MonoBehaviour
         if (other.tag == "Ground" || other.tag == "FireBreakable")
         {
             Destroy(gameObject);
-        } else if (other.tag == "Player")
+        } /* else if (other.tag == "Player")
         {
             other.SendMessage("ProjectileHit", damage);
             Destroy(gameObject);
-        }
+        } */
     }
 }

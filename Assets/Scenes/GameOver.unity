@@ -268,8 +268,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1026470116}
   - component: {fileID: 1026470115}
-  - component: {fileID: 1026470114}
   - component: {fileID: 1026470113}
+  - component: {fileID: 1026470117}
   m_Layer: 0
   m_Name: Camera
   m_TagString: Untagged
@@ -321,14 +321,6 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
---- !u!81 &1026470114
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1026470112}
-  m_Enabled: 1
 --- !u!20 &1026470115
 Camera:
   m_ObjectHideFlags: 0
@@ -395,6 +387,14 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!81 &1026470117
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1026470112}
+  m_Enabled: 1
 --- !u!1 &1086823793
 GameObject:
   m_ObjectHideFlags: 0
@@ -514,7 +514,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59765f3a15ffb85479bf962e99aadbfe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameOver
+  CanAttack: {fileID: 11400000, guid: 016185d478fec28468ff8f01b5a69b9f, type: 2}
+  CanGlide: {fileID: 11400000, guid: c63ffc84ed9ddc544a54145047ba314d, type: 2}
+  CanWalljump: {fileID: 11400000, guid: a3688980bb514134eb632c149f58146c, type: 2}
+  checkpointGot: {fileID: 11400000, guid: 87fb443e925181f46a5ad731cbf4e002, type: 2}
   RespawnScene: {fileID: 11400000, guid: 404dbc807c055a54a8379f0473b64d57, type: 2}
+  isGameOver: {fileID: 11400000, guid: c49ce220ea8ac45409f384083f807ae1, type: 2}
 --- !u!1 &1618671837
 GameObject:
   m_ObjectHideFlags: 0

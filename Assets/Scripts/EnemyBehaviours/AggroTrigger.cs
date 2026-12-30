@@ -1,8 +1,8 @@
 using UnityEngine;
 
-public class AggroTrigger : MonoBehaviour
+public class AggroTrigger : MonoBehaviour //initially MonoBehavior
 {
-    void OnTriggerEnter2D(Collider2D other)
+    void OnTriggerEnter2D(Collider2D other)      //not sure if these even work
     {
         if (other.tag == "Player")
         {
@@ -10,11 +10,12 @@ public class AggroTrigger : MonoBehaviour
         }
     }
 
-    void OnTriggerExit2D(Collider2D other)
+    /*void OnTriggerExit2D(Collider2D other)
     {
         if (other.tag == "Player")
         {
-            SendMessageUpwards("AggroLeave");
+            //SendMessageUpwards("AggroLeave");
+            gameObject.SendMessage("AggroLeave");
         }
-    }
+    } */
 }

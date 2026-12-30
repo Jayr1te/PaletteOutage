@@ -10,6 +10,8 @@ TagManager:
   - Ground
   - EnemyHitbox
   - Projectile
+  - Checkpoint
+  - Music
   layers:
   - Default
   - TransparentFX

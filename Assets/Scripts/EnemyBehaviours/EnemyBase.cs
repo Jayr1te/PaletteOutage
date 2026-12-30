@@ -13,6 +13,8 @@ public class EnemyBase : MonoBehaviour
     protected Animator animator;
     protected GameObject player;
 
+    protected AudioSource audioSource;
+
     // sets references to components common to every enemy
     protected virtual void Startup()
     {
@@ -20,6 +22,8 @@ public class EnemyBase : MonoBehaviour
         sprite = GetComponent<SpriteRenderer>();
         animator = GetComponent<Animator>();
         player = GameObject.Find("Player");
+        audioSource = GetComponent<AudioSource>();
+        GetComponent<BoxCollider2D>().enabled = true;
     }
 
     // defines how to attack
@@ -35,7 +39,12 @@ public class EnemyBase : MonoBehaviour
 
         if (health <= 0)
         {
-            Destroy(gameObject);
+            audioSource.Play();
+
+            sprite.color = new Color(1, 1, 1, 0f); //making it invisible
+            GetComponent<BoxCollider2D>().enabled = false; //disabling box collider so it can't hurt you
+
+            Destroy(gameObject, .5f); //still alive for a bit //make it invincible for a bit
         }
     }
 
@@ -79,7 +88,7 @@ public class EnemyBase : MonoBehaviour
     // how to respond to various triggers, such as being attacked
     public void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.tag == "PlayerFireAttack")
+        if (other.tag == "PlayerFireAttack") //what is this then
         {
             Die(1);
         }

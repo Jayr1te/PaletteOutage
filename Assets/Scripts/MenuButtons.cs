@@ -15,10 +15,10 @@ public class MenuButtons : MonoBehaviour
 
     public void startGame()
     {
-        CanAttack.b = false;
+        CanAttack.b = false; //this is the only time they are set to false ever
         CanWalljump.b = false;
         CanGlide.b = false;
-        PlayerHealth.i = 6;
+        //PlayerHealth.i = 6;
         if (RoomManager.Instance != null)
         {
             RoomManager.Instance.playerSpawnSet = false;
@@ -45,5 +45,12 @@ public class MenuButtons : MonoBehaviour
         audioSource.PlayOneShot(clip);
         yield return new WaitForSeconds(actionDelay);
         SceneManager.LoadScene(sceneIndex);
+    }
+
+    public void quitGame()
+    {
+        Debug.Log("quit game");
+        StartCoroutine(PlaySoundAndAct(selectionSound, 0));
+        Application.Quit();
     }
 }

@@ -1,2 +1,16 @@
 fileFormatVersion: 2
 guid: 59765f3a15ffb85479bf962e99aadbfe
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - CanAttack: {instanceID: 0}
+  - CanGlide: {instanceID: 0}
+  - CanWalljump: {instanceID: 0}
+  - checkpointGot: {instanceID: 0}
+  - RespawnScene: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

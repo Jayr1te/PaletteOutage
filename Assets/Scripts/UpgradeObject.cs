@@ -1,7 +1,11 @@
 using UnityEngine;
+using UnityEngine.U2D;
 
 public class UpgradeObject : MonoBehaviour
 {
+
+    public AudioSource soundPlayer;
+    //public AudioClip itemsound;
 
     public bool giveAttack = false;
     public bool giveWalljump = false;
@@ -12,9 +16,16 @@ public class UpgradeObject : MonoBehaviour
     public GlobalBool CanWalljump;
     public GlobalInt PlayerHealth;
 
+    private SpriteRenderer sprite;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        soundPlayer = GetComponent<AudioSource>();
+        sprite = GetComponent<SpriteRenderer>();
+
+        //gameObject.SetActive(true);
+
         if (giveAttack && CanAttack.b)
         {
             Destroy(gameObject);
@@ -62,7 +73,11 @@ public class UpgradeObject : MonoBehaviour
                 CanGlide.b = true;
             }
 
-            Destroy(gameObject);
+            if (gameObject != null) soundPlayer.Play();
+            sprite.color = new Color(1, 1, 1, 0f); //making it invisible
+            //soundPlayer.PlayOneShot(itemsound);
+            //gameObject.SetActive(false);
+            Destroy(gameObject, 1f);
 
         }
     }
