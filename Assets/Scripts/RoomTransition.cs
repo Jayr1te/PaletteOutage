@@ -6,8 +6,6 @@ using UnityEngine.UIElements;
 
 public class RoomTransition : MonoBehaviour
 {
-    //public static RoomTransition Instance { get; private set; }
-
     public string targetScene = "Start";
     public float playerTargetX = 0;
     public float playerTargetY = 0;
@@ -30,16 +28,12 @@ public class RoomTransition : MonoBehaviour
         {
             RoomManager.Instance.playerSpawnSet = true;
             RoomManager.Instance.playerSpawnX = playerTargetX;
-            RoomManager.Instance.playerSpawnY = playerTargetY; //idk what the hell anything is anymore
-
-            //TESTING
-            //other.transform.position = new Vector3(playerTargetX, playerTargetY, 0); //this is supposed to move player
-
+            RoomManager.Instance.playerSpawnY = playerTargetY;
             SceneManager.LoadScene(targetScene);
         }
     }
 
-    void OnTriggerExit(Collider other) //might not be this one. idk if this does anything
+    void OnTriggerExit(Collider other) 
     {
         if (other.CompareTag("Player"))
         {

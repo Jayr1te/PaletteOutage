@@ -22,35 +22,14 @@ public class GameOver : MonoBehaviour
     void Start()
     {
         soundPlayer = GetComponent<AudioSource>();
-        /*foreach (AudioSource audio in FindObjectsByType<AudioSource>(FindObjectsSortMode.None)) //is it gonna let me
-            audio.Stop(); //i think pause and stop work the same (broken)
-        */
-
-        //isGameOver.b = true; //yeah so this plays on start what the hell
-        //Debug.Log("hey the game is over now idiot");
-
-        //can you disable other objects
-        //fuck it can't see dontdestroyonload apparently
     }
 
     private void Awake()
     {
-        isGameOver.b = true; //better but this variable is useless apparently
-        Debug.Log("hey the game is over now idiot"); //OK AT LEAST THIS WORKS
+        isGameOver.b = true; 
 
         music = GameObject.FindGameObjectWithTag("Music");
-        if (music != null) music.SetActive(false); //this allowed? //gonna get rid of other stuff idek
-
-
-
-
-        //wait hold on
-        //OK SO THIS STOPS THE AUDIO IN GAMEOVER (GOOD)
-        //AND THE START SAYS CANNOT PLAY A DISABLED AUDIO SOURCE
-        //BUT THIS DIDN'T DO THE DISABLING
-        //SO WHAT DID??????????????????????????
-        //foreach (AudioSource audio in FindObjectsByType<AudioSource>(FindObjectsSortMode.None)) 
-            //audio.Pause(); //i think pause and stop work the same (broken)
+        if (music != null) music.SetActive(false);
     }
 
         // Update is called once per frame
@@ -65,31 +44,9 @@ public class GameOver : MonoBehaviour
         {
             RoomManager.Instance.playerSpawnSet = false;
         }
-        //CanAttack.b = false;
-        //CanWalljump.b = false;
-        //CanGlide.b = false;
-
-        //stop sound //by destroying objects?
-        //music = GameObject.FindGameObjectWithTag("Music"); //does this work
-        /*music = GameObject.Find("DataSounds"); //and then if this works also do ForestSounds
-        Debug.Log(music);
-        
-        if (music != null)
-        {
-            Debug.Log("found music:" + music);
-            Destroy(music);
-        }*/
-
-        //new train of thought
-        //soundPlayer.Stop();
-
-
 
         isGameOver.b = false;
 
-
-
-        //SceneManager.LoadScene(RespawnScene.str); //couldn't get this to work so we're going back to start
         if (checkpointGot.b == false)
         {
             CanAttack.b = false;

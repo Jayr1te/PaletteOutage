@@ -88,7 +88,7 @@ public class EnemyBase : MonoBehaviour
     // how to respond to various triggers, such as being attacked
     public void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.tag == "PlayerFireAttack") //what is this then
+        if (other.tag == "PlayerFireAttack")
         {
             Die(1);
         }

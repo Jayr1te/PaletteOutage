@@ -6,28 +6,14 @@ public class MusicPlayer2 : MonoBehaviour
 {
     private AudioSource soundPlayer;
 
-    private Scene scene; //is this used
-
     public GlobalBool isGameOver;
 
-    //more testing
     private GameObject delete;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-    }
-
-    //private AudioSource soundPlayer;
     private void Awake()
     {
         delete = GameObject.Find("ForestSounds"); //find forestsounds
-        Destroy(delete); //initially after nummusicplayers, is this ok?
+        Destroy(delete);
 
         soundPlayer = GetComponent<AudioSource>(); //gets audio source from the object
 
@@ -50,7 +36,7 @@ public class MusicPlayer2 : MonoBehaviour
         if (!isGameOver.b)
         {
             Debug.Log("yes sound");
-            soundPlayer.playOnAwake = true; //idk if i need this
+            soundPlayer.playOnAwake = true;
             gameObject.SetActive(true);
         }
 

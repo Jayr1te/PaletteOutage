@@ -9,21 +9,6 @@ public class MusicPlayer : MonoBehaviour
 
     public GlobalBool isGameOver;
 
-    private Scene scene;
-    private string sceneName; //are any of these used
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-    }
-
-    //private AudioSource soundPlayer;
     private void Awake()
     {
         soundPlayer = GetComponent<AudioSource>(); 
@@ -48,7 +33,7 @@ public class MusicPlayer : MonoBehaviour
         if (!isGameOver.b)
         {
             Debug.Log("yes sound");
-            soundPlayer.playOnAwake = true; //idk if i need this
+            soundPlayer.playOnAwake = true;
             gameObject.SetActive(true);
         } 
     }

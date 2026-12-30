@@ -15,7 +15,7 @@ public class MenuButtons : MonoBehaviour
 
     public void startGame()
     {
-        CanAttack.b = false; //this is the only time they are set to false ever
+        CanAttack.b = false;
         CanWalljump.b = false;
         CanGlide.b = false;
         //PlayerHealth.i = 6;

@@ -20,7 +20,6 @@ public class Player : MonoBehaviour
     public AudioSource audioSource;
     public AudioClip swingSound;
     public AudioClip jumpSound;
-    //testing
     public AudioClip runSound;
     public AudioClip fallSound;
     public AudioClip windSound;
@@ -46,11 +45,9 @@ public class Player : MonoBehaviour
     public TMP_Text healthText;
     private float invTime = 0;
 
-    //testing for run sound
     private int runTimes = 0;
     private int attackTimes = 0;
 
-    //TESTING
     public GlobalBool checkpointGot;
     public GlobalBool isGameOver;
 
@@ -72,9 +69,9 @@ public class Player : MonoBehaviour
         jumpAction = InputSystem.actions.FindAction("Jump");
         attackAction = InputSystem.actions.FindAction("Attack");
 
-        RespawnScene.str = setRespawnRoom; //i don't even think this works bc i always go back to start
+        RespawnScene.str = setRespawnRoom;
         checkpointGot.b = false;
-        isGameOver.b = false; //why does this not always read
+        isGameOver.b = false;
 
         if (RoomManager.Instance.playerSpawnSet)
         {
@@ -82,19 +79,11 @@ public class Player : MonoBehaviour
             Debug.Log("PLAYER SCRIPT Y" + RoomManager.Instance.playerSpawnY);
             float x = RoomManager.Instance.playerSpawnX;
             float y = RoomManager.Instance.playerSpawnY;
-            //transform.position = new Vector3(RoomManager.Instance.playerSpawnX,RoomManager.Instance.playerSpawnY,0);
 
-            transform.position = new Vector3(x,y, 0); //this is ok sometimes
+            transform.position = new Vector3(x,y, 0);
 
             Debug.Log(transform.position.x);
             Debug.Log(transform.position.y);
-            //WHY ISN'T IT GOING THERE RAHHHHHHHHHHH
-
-            //gonna try one more thing and then make teleporter objects //no ok that's actually hard
-
-
-
-            //transform.position = new Vector3(RoomTransition.Instance.playerTargetX, RoomTransition.Instance.playerTargetY, 0);
         } 
 
         if (PlayerHealth.i <= 0)
@@ -116,7 +105,6 @@ public class Player : MonoBehaviour
                 maxSpeed = 6.0f;
                 animator.SetBool("OnFloor",true);
                 animator.SetBool("onWall",false);
-                //audioSource.PlayOneShot(swingSound); //ok this ain't it
 
                 rb.linearVelocityY = 0.0f;
 
@@ -162,11 +150,7 @@ public class Player : MonoBehaviour
 
                 if (moveAction.ReadValue<float>() != 0.0)
                 {
-                    //audioSource.PlayOneShot(runSound); //this plays like 10 billion times, try getkeydown and getkeyup
-
                     direction = Mathf.Sign(moveAction.ReadValue<float>());
-
-
                 } 
 
                 if (!snap)
@@ -178,9 +162,7 @@ public class Player : MonoBehaviour
                 if (attackAction.WasPressedThisFrame() && CanAttack.b)
                 {
                     animator.SetBool("StartAttack",true);
-                    audioSource.PlayOneShot(swingSound); //try this
-
-                    //attackTimes = 0;
+                    audioSource.PlayOneShot(swingSound);
                 }
 
                 if (jumpAction.WasPressedThisFrame())
@@ -190,32 +172,20 @@ public class Player : MonoBehaviour
                     state = 1;
                     break;
                 }
-
-                /*if (moveAction.WasPressedThisFrame()) //i added this idk if it'll work //only plays once
-                {
-                    audioSource.PlayOneShot(runSound);
-                    break;
-                } */
-
-                //might have to do an if/else
-
                 
                 if ((Input.GetKeyDown(KeyCode.LeftArrow) || Input.GetKeyDown(KeyCode.RightArrow)) && (runTimes != 1 && runTimes != 0))
                 {
-                    //audioSource.Play(); //does this work
-                    audioSource.PlayOneShot(runSound); //is this gonna loop? 
+                    audioSource.PlayOneShot(runSound); 
                     if (state != 0)
                     {
                         break;
                     }
                 }
 
-                if ((Input.GetKeyUp(KeyCode.LeftArrow) || Input.GetKeyUp(KeyCode.RightArrow))) //does this work
+                if ((Input.GetKeyUp(KeyCode.LeftArrow) || Input.GetKeyUp(KeyCode.RightArrow))) 
                 {
-                    audioSource.Stop(); //is this gonna break things? //GONNA TRY SOME SHIT
+                    audioSource.Stop(); 
                 }
-                
-
 
                 break;
             
@@ -263,8 +233,6 @@ public class Player : MonoBehaviour
                 {
                     groundSpeed = rb.linearVelocityX;
                     state = 0;
-
-                    //IDK IF THIS IS IT
                     audioSource.PlayOneShot(fallSound);
                 }
 
@@ -288,19 +256,8 @@ public class Player : MonoBehaviour
 
                 if(rb.linearVelocityY < 0 && checkWall() && CanWalljump.b)
                 {
-                    //audioSource.PlayOneShot(jumpSound);
                     state = 3;
                 }
-
-                /*if (state != 0) //testing
-                {
-                    audioSource.Pause(); //did this work better as pause? //this works for the RUN but not EVERYTHING ELSE
-
-                    if (state == 0)
-                    {
-                        audioSource.Play(); //ok now the jump is broken
-                    }
-                } */
 
                 break;
             
@@ -345,8 +302,6 @@ public class Player : MonoBehaviour
                 {
                     groundSpeed = rb.linearVelocityX;
                     state = 0;
-
-                    //stopping. idk if this'll work
                     audioSource.Stop();
                 }
 
@@ -369,11 +324,6 @@ public class Player : MonoBehaviour
                     audioSource.PlayOneShot(jumpSound);
                     state = 3;
                 }
-
-                /*if (state != 0) //testing
-                {
-                    audioSource.Stop();
-                } */
 
                 break;
             
@@ -446,11 +396,6 @@ public class Player : MonoBehaviour
                     break;
                 }
 
-                /*if (state != 0) //testing
-                {
-                    audioSource.Stop();
-                } */
-
                 break;
 
         }
@@ -477,7 +422,6 @@ public class Player : MonoBehaviour
         if (PlayerHealth.i == 0)
         {
             SceneManager.LoadScene("GameOver");
-            //isGameOver.b = true; //everything is backwards for some reason what if we made this false //THIS DOES NOTHING
         }
 
         healthText.text = "Health - " + PlayerHealth.i.ToString() + " / 6";
@@ -572,7 +516,6 @@ public class Player : MonoBehaviour
 
     public void PlayRun()
     {
-        //probably check if not playing first
         runTimes++;
 
         if (runTimes == 1)
@@ -580,9 +523,9 @@ public class Player : MonoBehaviour
             audioSource.PlayOneShot(runSound);
         } 
 
-        if ((Input.GetKeyUp(KeyCode.LeftArrow) || Input.GetKeyUp(KeyCode.RightArrow))) //does this work //this do ANYTHING??
+        if ((Input.GetKeyUp(KeyCode.LeftArrow) || Input.GetKeyUp(KeyCode.RightArrow)))
         {
-            audioSource.Stop(); //is this gonna break things? //GONNA TRY SOME SHIT
+            audioSource.Stop();
         }
     } 
 
@@ -608,11 +551,11 @@ public class Player : MonoBehaviour
         }
     }
 
-    public void AttackSound() //i think this is unused now?
+    public void AttackSound() 
     {
         attackTimes++;
-        Debug.Log(attackTimes); //WHY DOES THIS GO UP SO MANY TIMES
-        audioSource.Stop(); //so the swing kinda works with this but then it breaks EVERYTHING
+        Debug.Log(attackTimes); 
+        audioSource.Stop(); 
         audioSource.PlayOneShot(swingSound);
         Debug.Log("play");
 
@@ -621,8 +564,7 @@ public class Player : MonoBehaviour
 
     public void Wind()
     {
-        audioSource.PlayOneShot(windSound); //i'm unsure if i need to add anything else //possibly volume
-        //audioSource.Stop();
+        audioSource.PlayOneShot(windSound); 
     }
 
 }

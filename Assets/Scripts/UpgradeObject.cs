@@ -5,7 +5,6 @@ public class UpgradeObject : MonoBehaviour
 {
 
     public AudioSource soundPlayer;
-    //public AudioClip itemsound;
 
     public bool giveAttack = false;
     public bool giveWalljump = false;
@@ -23,8 +22,6 @@ public class UpgradeObject : MonoBehaviour
     {
         soundPlayer = GetComponent<AudioSource>();
         sprite = GetComponent<SpriteRenderer>();
-
-        //gameObject.SetActive(true);
 
         if (giveAttack && CanAttack.b)
         {
@@ -75,8 +72,6 @@ public class UpgradeObject : MonoBehaviour
 
             if (gameObject != null) soundPlayer.Play();
             sprite.color = new Color(1, 1, 1, 0f); //making it invisible
-            //soundPlayer.PlayOneShot(itemsound);
-            //gameObject.SetActive(false);
             Destroy(gameObject, 1f);
 
         }
